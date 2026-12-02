@@ -82,15 +82,6 @@ python figures.py    # writes the figures to output/
 
 `analysis.py` computes run-to-run variability, the engine × layout two-way ANOVA, the Query 2 decomposition, reserved-resource cost (AWS Fargate on-demand prices), the Latency–Cost Index with Pareto fronts and switch weights, the price/complexity sensitivity analysis, bootstrap stability and the leave-one-query-out transfer test.
 
-## Changes since the original upload
-
-- Hive Q1 base form (A1, A2, B1, B2): added the join condition `a.GLOBALEVENTID = b.GLOBALEVENTID`, which was missing from the uploaded files.
-- Hive Q2 layout E (E1, E2): `TABLESAMPLE` moved after the table name; the uploaded `WHERE … AND TABLESAMPLE` form is not valid HiveQL.
-- Spark Q3 B1: hard-coded table name replaced by the `<Table_Name>` placeholder.
-- Added the per-run measurements, the analysis scripts and this README.
-
-The query scripts were originally written and uploaded by Muhammad Aiman Akmal Pardan.
-
 ## Licence
 
 The queries, scripts and measurements in this repository are released under the MIT License (see `LICENSE`). The GDELT data on Zenodo carry their own licence (CC BY 4.0).
