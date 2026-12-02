@@ -90,3 +90,7 @@ python figures.py    # writes the figures to output/
 - Added the per-run measurements, the analysis scripts and this README.
 
 The query scripts were originally written and uploaded by Muhammad Aiman Akmal Pardan.
+
+## Licence
+
+The queries, scripts and measurements in this repository are released under the MIT License (see `LICENSE`). The GDELT data on Zenodo carry their own licence (CC BY 4.0).
