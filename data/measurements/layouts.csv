@@ -1,0 +1,11 @@
+config,table_type,format,partitioning_bucketing,table_size_mb
+A1,internal,TextFile,none,3681.88
+A2,internal,Parquet,none,1487.74
+B1,external,TextFile,none,3681.88
+B2,external,Parquet,none,1487.74
+C1,internal,TextFile,partitioned,3640.96
+C2,internal,Parquet,partitioned,1249.18
+D1,internal,TextFile,bucketed,3725.5
+D2,internal,Parquet,bucketed,1553.09
+E1,internal,TextFile,partitioned+bucketed,3640.96
+E2,internal,Parquet,partitioned+bucketed,1421.12
