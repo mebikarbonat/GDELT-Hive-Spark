@@ -2,7 +2,7 @@ from pyspark.sql import SparkSession
 import time
 
 spark = SparkSession.builder \
-    .appName("HiveQL_Query_GDELTB1") \
+    .appName("HiveQL_Query_<Table_Name>") \
     .enableHiveSupport() \
     .getOrCreate()
 
@@ -19,7 +19,7 @@ SELECT
     ROUND(STDDEV_POP(GoldsteinScale), 2) as daily_volatility,
     ROUND(AVG(GoldsteinScale), 2) as avg_daily_impact
 
-FROM GDELTB1
+FROM <Table_Name>
 WHERE Actor1Code IS NOT NULL 
   AND SQLDATE IS NOT NULL
   AND GoldsteinScale IS NOT NULL

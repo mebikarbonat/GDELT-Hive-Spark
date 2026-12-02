@@ -16,6 +16,7 @@ sum (case when a.GoldsteinScale >= -5 and a.GoldsteinScale < 0 then 1 else 0 end
 
 from <Table_Name> a
 join <Table_Name> b 
+on a.GLOBALEVENTID = b.GLOBALEVENTID
 
 
 where a.Actor1Code is not NULL 
